@@ -1,0 +1,63 @@
+{
+  // ───── Logo / Imagen ─────
+  "logo": {
+    "type": "auto",
+    "source": "~/.config/fastfetch/frierenBG.png",
+    "width": 25,
+    "height": 12,
+    "padding": {
+      "right": 3
+    }
+  },
+
+  // ───── Modules ─────
+  "modules": [
+    {
+      "type": "title",
+      "color": {
+        "user": "#8aadf4",
+        "host": "#8bd5ca"
+      }
+    },
+
+    "break",
+
+    {
+      "type": "os",
+      "key": "󰣇 OS",
+      "keyColor": "#81a1c1"
+    },
+
+    "break",
+
+    {
+      "type": "kernel",
+      "key": " Kernel",
+      "keyColor": "#81a1c1"
+    },
+
+    "break",
+
+    {
+      "type": "uptime",
+      "key": " Uptime",
+      "keyColor": "#81a1c1"
+    },
+
+    "break",
+
+    {
+      "type": "wm",
+      "key": " WM",
+      "keyColor": "#81a1c1"
+    },
+
+    "break",
+
+    {
+      "type": "terminal",
+      "key": " Terminal",
+      "keyColor": "#81a1c1"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+* {
+    background: transparent;
+    font-weight: 700;
+    color: #1e1e2e;
+    font-family: "Onest";
+    font-size: 14px;
+}
+
+#window,
+#workspaces,
+#clock,
+#tray,
+#battery, 
+#pulseaudio,
+#cpu,
+#memory,
+#custom-arch
+{
+    padding: 0.1rem 1rem;
+    margin: 0rem 0.3rem;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.85);
+    box-shadow: 0px 2px 3px 0px rgba(183, 182, 192, 0.601);
+}
+
+#custom-arch {
+    padding: 0rem 1.7rem 0 1rem; 
+    font-size: 24px;
+    transition: all 0.4s ease;
+}
+
+#custom-arch:hover {
+    background: rgb(251, 228, 205);
+    color: rgb(28, 43, 58);
+}
+
+#group-power #custom-power {
+    font-weight: 900;
+    background-color: rgba(255, 255, 255, 0.739);
+    color: rgb(247, 119, 155);
+    border-radius: 8px;
+    padding: 0.1rem 0.7rem;
+    box-shadow: 0px 2px 3px 0px rgba(183, 182, 192, 0.601);
+    margin: 0rem 0.3rem;
+    transition: all 0.4s ease;
+}
+
+#group-power #custom-power:hover {
+    background-color: rgb(254, 95, 170);
+    color: white;
+}
+
+/* 
+#group-power #custom-power
+#group-power #custom-quit,
+#group-power #custom-lock,
+#group-power #custom-reboot  
+*/
+
+#group-power #custom-quit,
+#group-power #custom-lock,
+#group-power #custom-reboot {
+    font-weight: 900;
+    margin: 0rem 0.3rem;
+    background: rgba(194, 195, 209, 0.565);
+    border-radius: 6px;
+    padding: 0.1rem 0.3rem;
+}
+
+#group-power #custom-quit {
+    background-color: rgb(81, 253, 99); 
+    color: white;
+}
+
+#group-power #custom-lock{
+    background-color: rgb(205, 92, 237);
+    color: white;
+}
+
+#group-power #custom-reboot {
+    background-color: rgb(125, 178, 252);
+    /* background-color: rgb(80, 232, 161); */
+    color: white;
+}
+
+#workspaces button {
+    padding: 0.2rem 1rem;
+    margin: 0.2rem;
+    background-color: rgba(252, 227, 201, 0.604);
+    border-radius: 24px;
+    box-shadow: 0px 1px 1px 0px rgba(187, 177, 177, 0.372);
+    transition: all 0.2s ease-out;
+}
+
+#workspaces button:hover {
+    background-color:  rgba(194, 195, 209, 0.565);
+}
+
+#window {
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+/* window#waybar.kitty {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+window#waybar.chromium {
+    background-color: #eeeeee;
+    color: #000000;
+} */
+
+/* make window module transparent when no windows present */
+window#waybar.empty #window {
+    padding: 0;
+}

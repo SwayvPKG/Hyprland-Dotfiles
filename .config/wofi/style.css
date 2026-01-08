@@ -1,0 +1,49 @@
+window {
+    background-color: rgba(215, 215, 215, 0.85);
+    border-radius: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    font-family: MesloLGS Nerd Font;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+#input {
+    margin: 12px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.65);
+    color: #1e1e2e;
+}
+
+#outer-box {
+    padding: 10px;
+}
+
+#scroll {
+    margin-top: 6px;
+}
+
+#entry {
+    padding: 10px 14px;
+    margin: 4px 8px;
+    border-radius: 10px;
+    color: #1e1e2e;
+}
+
+#entry:hover {
+    background-color: rgba(200, 215, 255, 0.35);
+}
+
+#entry:selected {
+    background-color: rgba(251,  229,  204, 0.87);
+    color: #1e1e2e;
+}
+
+#text {
+    padding-left: 4px;
+}
+
+#img {
+    margin-right: 10px;
+}
